@@ -3,18 +3,225 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Homepage | Department of Information and Communication Technologies</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафедра ІКТ ХАІ</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<h1>Вітаємо на сайті кафедри Інформаційних і коммунікаційних технологій ім. О.О.Зеленського!</h1>
+<header>
+    <img src="images/logo.svg"
+         alt="Логотип кафедри"
+         title="Кафедра ІКТ ХАІ" width="100">
 
-<p>Це перший тестовий варіант нашого навчального проекту.</p>
+    <nav>
+        <ul>
+            <li><a href="#specialties">Спеціальності</a></li>
+            <li><a href="#science">Наука</a></li>
+            <li><a href="#news">Новини</a></li>
+            <li><a href="#contact">Контакти</a></li>
+        </ul>
+    </nav>
 
-<img src="images/logo.svg" alt="Логотип кафедри">
+    <button type="button">🔍</button>
+
+    <a href="index.html">UA</a>
+    <a href="index-en.html">EN</a>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Створюй майбутнє. Тут і зараз!</h1>
+
+        <p>
+            Вибери не просто освіту — обери шлях до свого
+            технологічного майбутнього! Кафедра ІКТ ХАІ —
+            це місце, де ідеї стають реальністю, а знання
+            відкривають двері до кар’єри мрії.
+        </p>
+
+        <a href="#specialties">Обрати спеціальність</a>
+
+        <p>
+            <img src="images/banner.jpg"
+                 alt="Телекомунікаційні технології"
+                 title="Сучасні технології" width="500">
+        </p>
+    </section>
+
+    <section id="specialties" class="specialties">
+        <h2>Наші спеціальності</h2>
+
+        <p>
+            Ми спеціалізуємось на підготовці фахівців
+            в області мережевих, програмних та
+            інформаційних технологій.
+        </p>
+
+        <article class="specialty-card">
+            <h3>126 — Інформаційні системи та технології</h3>
+            <p>Програмування та інформаційні системи.</p>
+        </article>
+
+        <article class="specialty-card">
+            <h3>172 — Електронні комунікації та радіотехніка</h3>
+            <p>Телекомунікаційні мережі та радіотехніка.</p>
+        </article>
+    </section>
+
+    <section class="statistics">
+        <h2>Якщо в числах</h2>
+
+        <div class="stat-card">
+            <h3>18</h3>
+            <p>Досвідчених викладачів</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>65</h3>
+            <p>Навчальних дисциплін</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>1200+</h3>
+            <p>Талановитих випускників</p>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <h2>Відгуки від випускників</h2>
+
+        <div class="carousel">
+
+            <article class="review-card">
+                <h3>Відгук №1</h3>
+                <p>Приклад відгуку випускника кафедри.</p>
+
+                <audio src="media/review.mp3" controls></audio>
+            </article>
+
+            <article class="review-card">
+                <h3>Відгук №2</h3>
+                <p>Приклад відгуку про навчання.</p>
+            </article>
+
+            <article class="review-card">
+                <h3>Відгук №3</h3>
+                <p>Приклад відгуку про практичну підготовку.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="science" class="science">
+        <h2>Наука та інновації</h2>
+        <h3>Від аудиторії — до реального проєкту</h3>
+
+        <p>
+            Наші студенти беруть участь у реальних проєктах,
+            розробляють ІТ-рішення та створюють стартапи.
+            На кафедрі діють наукові гуртки та лабораторії.
+        </p>
+
+        <img src="images/science.jpg"
+             alt="Наукова лабораторія"
+             title="Наукова діяльність" width="500">
+
+        <p>
+            <a href="#contact">Дізнатися більше</a>
+        </p>
+    </section>
+
+    <section class="partners">
+        <h2>Нам довіряють</h2>
+
+        <img src="images/partner1.jpg"
+             alt="Логотип компанії 1"
+             title="Компанія 1" width="120">
+
+        <img src="images/partner2.jpg"
+             alt="Логотип компанії 2"
+             title="Компанія 2" width="120">
+
+        <img src="images/partner3.jpg"
+             alt="Логотип компанії 3"
+             title="Компанія 3" width="120">
+    </section>
+
+    <section id="contact" class="contacts">
+        <h2>Контакти</h2>
+
+        <p>61070, Харків, вул. Вадима Манька, 17</p>
+        <p>НАУ ім. М. Є. Жуковського «ХАІ»</p>
+        <p>Кафедра інформаційно-комунікаційних технологій №504</p>
+
+        <p>
+            <a href="mailto:k504@khai.edu">k504@khai.edu</a>
+        </p>
+
+        <p>
+            <a href="tel:+380995025775">+38 (099) 502-57-75</a>
+        </p>
+    </section>
+
+    <section id="news" class="news">
+        <h2>Новини</h2>
+
+        <div class="carousel">
+
+            <article class="news-card">
+                <iframe width="350" height="200"
+                        src="https://www.youtube.com/embed/68hJnhDnHck?autoplay=1&amp;mute=1&amp;controls=0"
+                        title="Відео кафедри ІКТ ХАІ"
+                        allow="autoplay"
+                        allowfullscreen>
+                </iframe>
+
+                <div class="news-content">
+                    <h3>Відео кафедри</h3>
+                    <p>Знайомство з кафедрою ІКТ ХАІ.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="video-placeholder">
+                    Відео відсутнє
+                </div>
+
+                <div class="news-content">
+                    <h3>Наукові проєкти</h3>
+                    <p>Студентські розробки.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="video-placeholder">
+                    Відео відсутнє
+                </div>
+
+                <div class="news-content">
+                    <h3>День відкритих дверей</h3>
+                    <p>Інформація для абітурієнтів.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <img src="images/logo.svg"
+         alt="Логотип кафедри"
+         title="Кафедра ІКТ ХАІ" width="80">
+
+    <p>Кафедра інформаційно-комунікаційних технологій</p>
+
+    <a href="mailto:k504@khai.edu">k504@khai.edu</a>
+
+    <p>Харківський авіаційний інститут</p>
+</footer>
 
 <script src="js/main.js"></script>
 
