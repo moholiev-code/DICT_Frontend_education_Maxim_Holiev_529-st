@@ -1,9 +1,53 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #8E8E8E;
-    color: #FFF;
-    max-width: 1280px;
-    margin: 50px auto;
-    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    color: black;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+}
+
+.carousel article {
+    min-width: 350px;
+}
+
+.video-placeholder {
+    width: 350px;
+    height: 200px;
+    background-color: lightgray;
+    text-align: center;
+    line-height: 200px;
+}
+
+iframe {
+    border: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+input, textarea {
+    padding: 5px;
 }

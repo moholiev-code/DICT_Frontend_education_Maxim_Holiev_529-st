@@ -3,18 +3,387 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Homepage | Department of Information and Communication Technologies</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафедра ІКТ ХАІ</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<h1>Вітаємо на сайті кафедри Інформаційних і коммунікаційних технологій ім. О.О.Зеленського!</h1>
+<header>
+    <img src="images/logo.svg"
+         alt="Логотип кафедри"
+         title="Кафедра ІКТ ХАІ" width="100">
 
-<p>Це перший тестовий варіант нашого навчального проекту.</p>
+    <nav>
+        <ul>
+            <li><a href="#specialties">Спеціальності</a></li>
+            <li><a href="#science">Наука</a></li>
+            <li><a href="#news">Новини</a></li>
+            <li><a href="#contact">Контакти</a></li>
+        </ul>
+    </nav>
 
-<img src="images/logo.svg" alt="Логотип кафедри">
+    <button type="button">🔍</button>
+
+    <a href="index.html">UA</a>
+    <a href="index-en.html">EN</a>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Створюй майбутнє. Тут і зараз!</h1>
+
+        <p>
+            Вибери не просто освіту — обери шлях до свого
+            технологічного майбутнього! Кафедра ІКТ ХАІ —
+            це місце, де ідеї стають реальністю, а знання
+            відкривають двері до кар’єри мрії.
+        </p>
+
+        <a href="#specialties">Обрати спеціальність</a>
+
+        <p>
+            <img src="images/banner.jpg"
+                 alt="Телекомунікаційні технології"
+                 title="Сучасні технології" width="500">
+        </p>
+    </section>
+
+    <section id="specialties" class="specialties">
+        <h2>Наші спеціальності</h2>
+
+        <p>
+            Ми спеціалізуємось на підготовці фахівців
+            в області мережевих, програмних та
+            інформаційних технологій.
+        </p>
+
+        <article class="specialty-card">
+            <h3>126 — Інформаційні системи та технології</h3>
+            <p>Програмування та інформаційні системи.</p>
+        </article>
+
+        <article class="specialty-card">
+            <h3>172 — Електронні комунікації та радіотехніка</h3>
+            <p>Телекомунікаційні мережі та радіотехніка.</p>
+        </article>
+    </section>
+
+    <section class="education">
+        <h2>Освітня програма</h2>
+        <h3>Інжиніринг і програмування інфокомунікаційних систем</h3>
+        <h3>1 курс</h3>
+
+        <table>
+            <thead>
+            <tr>
+                <th>1 семестр</th>
+                <th>Кредити</th>
+                <th>2 семестр</th>
+                <th>Кредити</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            <tr>
+                <td>Мовні компетентності</td>
+                <td>3</td>
+                <td>Іноземна мова</td>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <td>Українські студії</td>
+                <td>3</td>
+                <td>Формування наукового світогляду</td>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <td>Правова компетентність</td>
+                <td>3</td>
+                <td>Основи теорії кіл</td>
+                <td>4</td>
+            </tr>
+
+            <tr>
+                <td>Вища математика</td>
+                <td>5</td>
+                <td>Вища математика</td>
+                <td>5</td>
+            </tr>
+
+            <tr>
+                <td>Дискретна математика</td>
+                <td>5</td>
+                <td>Фізика</td>
+                <td>5</td>
+            </tr>
+
+            <tr>
+                <td>Основи інфокомунікацій</td>
+                <td>5</td>
+                <td>Алгоритми і структури даних</td>
+                <td>4</td>
+            </tr>
+
+            <tr>
+                <td>Програмування на Python</td>
+                <td>4.5</td>
+                <td>Програмування на Python</td>
+                <td>4.5</td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Навчальна практика</td>
+                <td>3</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <p>
+            На першому курсі студенти вивчають основи
+            інфокомунікацій, програмування, математики та фізики.
+        </p>
+
+        <p>
+            Отримані знання використовуються для розробки
+            програмного забезпечення та роботи з інформаційними
+            і телекомунікаційними системами.
+        </p>
+    </section>
+
+    <section class="statistics">
+        <h2>Якщо в числах</h2>
+
+        <div class="stat-card">
+            <h3>18</h3>
+            <p>Досвідчених викладачів</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>65</h3>
+            <p>Навчальних дисциплін</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>1200+</h3>
+            <p>Талановитих випускників</p>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <h2>Відгуки від випускників</h2>
+
+        <div class="carousel">
+
+            <article class="review-card">
+                <h3>Відгук №1</h3>
+                <p>Приклад відгуку випускника кафедри.</p>
+
+                <audio src="media/review.mp3" controls></audio>
+            </article>
+
+            <article class="review-card">
+                <h3>Відгук №2</h3>
+                <p>Приклад відгуку про навчання.</p>
+            </article>
+
+            <article class="review-card">
+                <h3>Відгук №3</h3>
+                <p>Приклад відгуку про практичну підготовку.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="science" class="science">
+        <h2>Наука та інновації</h2>
+        <h3>Від аудиторії — до реального проєкту</h3>
+
+        <p>
+            Наші студенти беруть участь у реальних проєктах,
+            розробляють ІТ-рішення та створюють стартапи.
+            На кафедрі діють наукові гуртки та лабораторії.
+        </p>
+
+        <img src="images/science.jpg"
+             alt="Наукова лабораторія"
+             title="Наукова діяльність" width="500">
+
+        <p>
+            <a href="#contact">Дізнатися більше</a>
+        </p>
+    </section>
+
+    <section class="partners">
+        <h2>Нам довіряють</h2>
+
+        <img src="images/partner1.jpg"
+             alt="NIX Solutions"
+             title="NIX Solutions" width="120">
+
+        <img src="images/partner2.jpg"
+             alt="SoftServe"
+             title="SoftServe" width="120">
+
+        <img src="images/partner3.jpg"
+             alt="Sigma Software"
+             title="Sigma Software" width="120">
+    </section>
+
+    <section id="contact" class="contacts">
+        <h2>Контакти</h2>
+
+        <p>61070, Харків, вул. Вадима Манька, 17</p>
+        <p>НАУ ім. М. Є. Жуковського «ХАІ»</p>
+        <p>Кафедра інформаційно-комунікаційних технологій №504</p>
+
+        <p>
+            <a href="mailto:k504@khai.edu">k504@khai.edu</a>
+        </p>
+
+        <p>
+            <a href="tel:+380995025775">+38 (099) 502-57-75</a>
+        </p>
+    </section>
+
+    <section id="news" class="news">
+        <h2>Новини</h2>
+
+        <div class="carousel">
+
+            <article class="news-card">
+                <iframe width="350" height="200"
+                        src="https://www.youtube.com/embed/68hJnhDnHck?autoplay=1&amp;mute=1&amp;controls=0"
+                        title="Відео кафедри ІКТ ХАІ"
+                        allow="autoplay"
+                        allowfullscreen>
+                </iframe>
+
+                <div class="news-content">
+                    <h3>Відео кафедри</h3>
+                    <p>Знайомство з кафедрою ІКТ ХАІ.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="video-placeholder">
+                    Відео відсутнє
+                </div>
+
+                <div class="news-content">
+                    <h3>Наукові проєкти</h3>
+                    <p>Студентські розробки.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="video-placeholder">
+                    Відео відсутнє
+                </div>
+
+                <div class="news-content">
+                    <h3>День відкритих дверей</h3>
+                    <p>Інформація для абітурієнтів.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="feedback">
+        <h2>Вступ до університету</h2>
+
+        <form id="admission-form">
+
+            <p>
+                <label>
+                    Ім'я та прізвище:<br>
+                    <input type="text" name="name" required>
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    Контактний телефон:<br>
+                    <input type="tel" name="phone" required>
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    Електронна пошта:<br>
+                    <input type="email" name="email" required>
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    Telegram:<br>
+                    <input type="text" name="telegram">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    НМТ — математика:<br>
+                    <input type="number" name="math"
+                           min="100" max="200">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    НМТ — українська мова:<br>
+                    <input type="number" name="ukrainian"
+                           min="100" max="200">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    НМТ — історія України:<br>
+                    <input type="number" name="history"
+                           min="100" max="200">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    Предмет НМТ за вибором та бал:<br>
+                    <input type="text" name="subject">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    Ваші запитання:<br>
+                    <textarea name="message" rows="5" cols="40"></textarea>
+                </label>
+            </p>
+
+            <button type="submit">Надіслати</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <img src="images/logo.svg"
+         alt="Логотип кафедри"
+         title="Кафедра ІКТ ХАІ" width="80">
+
+    <p>Кафедра інформаційно-комунікаційних технологій</p>
+
+    <a href="mailto:k504@khai.edu">k504@khai.edu</a>
+
+    <p>Харківський авіаційний інститут</p>
+</footer>
 
 <script src="js/main.js"></script>
 
